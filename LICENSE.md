@@ -1,83 +1,108 @@
 # Licence de Margo
 
-**Libre d'utilisation, sous réserve.**
+**Application gratuite avec achats intégrés. Logiciel propriétaire.**
+
+Application réalisée par Anthony BELKACEM EI, assistée par IA : Claude Code (Anthropic).
 
 Copyright (c) 2026 Anthony BELKACEM, entrepreneur individuel (EI)
 SIREN 539 825 547 - SIRET 539 825 547 00042
 Siège : 200 rue de la Croix Nivert, 75015 Paris
 Contact : apps@ohtna.fr
-Demandes de licence : licence@ohtna.fr
+Licences et autorisations : licence@ohtna.fr
 
-Le logiciel Margo (code source, exécutables, interface, textes et éléments graphiques,
-ci-après « le Logiciel ») est la propriété d'Anthony BELKACEM EI (ci-après « le Propriétaire »).
+## 1. Objet
 
-## 1. Droits accordés
+Margo (code, exécutables, interface, textes, éléments graphiques et contenus, ci-après « le Logiciel »)
+appartient à Anthony BELKACEM EI (ci-après « le Propriétaire »), sous réserve des droits des tiers.
+Le Logiciel est concédé sous licence, il n'est pas cédé. L'installer ou l'utiliser vaut acceptation
+de la présente licence.
 
-Le Propriétaire autorise gratuitement toute **personne physique** (particulier) à :
+## 2. Version gratuite
 
-- utiliser le Logiciel **à titre privé et non professionnel** ;
-- installer le Logiciel sur ses propres ordinateurs, à partir du **canal de téléchargement officiel**
-  désigné par le Propriétaire ;
-- modifier le Logiciel **pour son seul usage personnel**, sans diffuser la version modifiée ;
-  la présente licence et la mention du Propriétaire sont conservées.
+Toute personne physique ou morale peut installer la version gratuite depuis le canal de téléchargement
+officiel et l'utiliser sans paiement, pour ses propres besoins. Le droit est non exclusif et non cessible.
 
-## 2. Interdictions
+La version gratuite comprend les fonctions que le Logiciel présente comme telles.
 
-Sans l'accord écrit et préalable du Propriétaire, il est interdit de :
+## 3. Achats intégrés et Margo Pro
 
-- vendre ou louer le Logiciel, une copie ou une version modifiée ;
-- l'intégrer, même partiellement, à une offre payante (produit, abonnement, service, prestation,
-  installation ou assistance facturée) ;
-- le copier, le redistribuer, le republier ou le mettre en téléchargement en dehors du canal
-  officiel, même gratuitement ;
-- diffuser une version modifiée, même gratuitement ;
-- l'utiliser dans un cadre professionnel ou par une personne morale (entreprise, administration,
-  association, établissement d'enseignement), même en interne ;
-- supprimer ou modifier les mentions de propriété, de licence et de contact.
+L'application propose des achats intégrés facultatifs : Margo Pro, des packs et des cahiers. Lorsqu'un
+achat passe par une boutique d'applications, les conditions de paiement de celle-ci s'appliquent aussi.
 
-Toute demande de licence ou d'autorisation (usage professionnel, redistribution, partenariat,
-prestation) : licence@ohtna.fr. Questions générales : apps@ohtna.fr.
+Margo Pro ouvre des fonctions et des contenus supplémentaires. Un achat est activé par un code ou par la
+boutique qui l'a encaissé.
 
-## 3. Propriété intellectuelle
+- Une licence Pro vaut pour **une personne physique**, sur les ordinateurs dont elle a l'usage
+  personnel. Dans une organisation, il faut une licence par utilisateur.
+- Elle est concédée sans limitation de durée.
+- Elle comprend les mises à jour publiées, sans engagement sur leur fréquence, leur contenu ou leur durée.
+- Le code est personnel. Il ne doit être ni communiqué, ni publié, ni partagé.
 
-Le Logiciel est une œuvre de l'esprit protégée par le Code de la propriété intellectuelle
-(articles L111-1 et L112-2). Le Propriétaire détient les droits exclusifs de reproduction, de
-modification et de mise sur le marché (article L122-6). Leur violation constitue un délit de
-contrefaçon (article L335-3), puni de trois ans d'emprisonnement et de 300 000 euros d'amende
-(article L335-2).
+Une évaluation de Margo Pro, limitée en durée et en étendue, peut être proposée.
 
-## 4. Réservation des droits (fouille de textes et de données, intelligence artificielle)
+Le prix et les conditions de vente sont communiqués avant l'achat.
 
-Conformément à l'article L122-5-3 III du Code de la propriété intellectuelle et à l'article 4 de la
-directive (UE) 2019/790, le Propriétaire s'oppose à toute utilisation du code, de l'interface, des
-textes et des éléments graphiques du Logiciel pour la fouille de textes et de données, notamment
-l'entraînement de systèmes d'intelligence artificielle, sans autorisation écrite préalable.
+## 4. Packs et cahiers
+
+Les packs de modèles et les cahiers, gratuits ou payants, sont réservés à l'usage de la personne qui les
+obtient et de son foyer, avec Margo et sur leurs propres tablettes.
+
+Sauf accord écrit du Propriétaire, il est interdit de les imprimer, copier pour un tiers, redistribuer,
+revendre, publier, ou utiliser dans une classe ou une structure. Un achat de pack ou de cahier n'ouvre pas
+Margo Pro, et inversement.
+
+## 5. Interdictions
+
+Sauf accord écrit et préalable du Propriétaire, il est interdit :
+
+- de vendre, louer, prêter contre paiement ou sous-licencier le Logiciel, un code ou un contenu ;
+- d'intégrer le Logiciel à un produit, un abonnement ou une offre vendus ;
+- de redistribuer ou mettre en téléchargement le Logiciel hors du canal officiel, même gratuitement ;
+- de modifier, traduire, adapter ou décompiler le Logiciel, ou de diffuser une version modifiée ;
+- de contourner, désactiver ou reproduire les protections, les codes ou les limites des versions ;
+- de supprimer ou modifier les mentions de propriété, de licence, de marque ou de filigrane.
+
+Les droits que la loi ne permet pas d'écarter sont réservés, notamment ceux de l'article L122-6-1 du Code
+de la propriété intellectuelle.
+
+## 6. Fouille de textes et de données, intelligence artificielle
+
+Le Propriétaire s'oppose à toute fouille de textes et de données sur le Logiciel, notamment pour
+l'entraînement de systèmes d'intelligence artificielle (article L122-5-3 III du Code de la propriété
+intellectuelle ; article 4 de la directive (UE) 2019/790).
 
 TDM-RESERVATION: 1
 
-## 5. Absence de garantie
+## 7. Garantie
 
-Le Logiciel est fourni « en l'état », sans garantie d'aucune sorte, expresse ou implicite,
-notamment de bon fonctionnement, d'adéquation à un usage particulier ou d'absence d'erreur.
-Sauvegardez votre tablette avant usage.
+La version gratuite est fournie en l'état. Margo agit sur votre tablette : sauvegardez-la avant usage.
 
-## 6. Limitation de responsabilité
+Les garanties que la loi accorde, notamment aux consommateurs pour les contenus et services numériques
+payants, ne sont ni écartées ni réduites.
 
-Dans les limites permises par la loi, le Propriétaire ne pourra être tenu responsable d'aucun
-dommage direct ou indirect (perte de données, de documents, d'exploitation ou de chiffre
-d'affaires) résultant de l'utilisation ou de l'impossibilité d'utiliser le Logiciel.
+## 8. Responsabilité
 
-## 7. Composants tiers
+Dans les limites permises par la loi, le Propriétaire ne répond pas des dommages indirects, ni des pertes
+qu'une sauvegarde aurait évitées. Envers un professionnel, sa responsabilité totale est limitée aux sommes
+payées pour le Logiciel au cours des douze derniers mois.
 
-Le Logiciel s'appuie sur des composants appartenant à des tiers, qui restent soumis à leurs propres
-licences : voir THIRD-PARTY-NOTICES.md.
+Aucune clause de la présente licence ne limite une responsabilité que la loi interdit de limiter.
 
-## 8. Marques
+## 9. Fin de la licence
 
-Projet indépendant, ni affilié, ni approuvé, ni sponsorisé par reMarkable AS. « reMarkable » est une
-marque de reMarkable AS. Les autres marques citées appartiennent à leurs détenteurs.
+Le non-respect de la présente licence met fin aux droits accordés, sous réserve des droits que la loi
+reconnaît à l'utilisateur.
 
-## 9. Droit applicable
+## 10. Composants tiers et marques
 
-La présente licence est régie par le droit français. Tout litige relève de la compétence des
-tribunaux de Paris, sous réserve des règles impératives applicables aux consommateurs.
+Les composants tiers restent soumis à leurs propres licences, qui prévalent pour ce qui les concerne :
+voir THIRD-PARTY-NOTICES.md.
+
+Projet indépendant, ni affilié, ni approuvé, ni sponsorisé par reMarkable AS. « reMarkable » est une marque
+de reMarkable AS. Les autres marques citées appartiennent à leurs détenteurs.
+
+## 11. Droit applicable
+
+Droit français. Entre professionnels, les tribunaux de Paris sont seuls compétents. Le consommateur garde
+les règles de compétence et les protections impératives dont il bénéficie, ainsi que le recours à un
+médiateur de la consommation.
