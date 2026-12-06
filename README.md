@@ -47,7 +47,7 @@ La sauvegarde est chiffrée ; notez sa clé de secours.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="dessins/sauvegarde_sombre.svg">
-    <img src="dessins/sauvegarde_clair.svg" alt="Dessin : des carnets rangés dans une boîte d'archives, avec la clé de secours" width="860">
+    <img src="dessins/sauvegarde_clair.svg" alt="Dessin : une sauvegarde chiffrée, un dossier fermé par un cadenas" width="860">
   </picture>
 </p>
 
