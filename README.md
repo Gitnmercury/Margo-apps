@@ -4,7 +4,7 @@
 
 <p align="center"><strong>De nouvelles pages pour votre reMarkable.</strong><br>
 20 modèles gratuits, vos propres pages, et toute votre bibliothèque.<br>
-Windows, Mac et Linux · reMarkable 1 et 2</p>
+Windows, Mac et Linux · reMarkable 1, 2 et Paper Pro Move</p>
 
 <p align="center"><a href="https://github.com/Gitnmercury/Margo-apps/releases/latest"><img src="captures/bouton_telecharger.png" alt="Télécharger Margo pour Windows, Mac ou Linux" width="380"></a></p>
 
