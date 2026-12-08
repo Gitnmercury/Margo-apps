@@ -6,7 +6,7 @@
 20 modèles gratuits, vos propres pages, et toute votre bibliothèque.<br>
 Windows, Mac et Linux · reMarkable 1, 2 et Paper Pro Move</p>
 
-<p align="center"><a href="https://github.com/Gitnmercury/Margo-apps/releases/latest"><img src="captures/bouton_telecharger.png" alt="Télécharger Margo pour Windows, Mac ou Linux" width="380"></a></p>
+<p align="center"><a href="https://github.com/OhtnaStudio/Margo/releases/latest"><img src="captures/bouton_telecharger.png" alt="Télécharger Margo pour Windows, Mac ou Linux" width="380"></a></p>
 
 <p align="center">
   <picture>
@@ -76,7 +76,7 @@ papier clair, sépia ou sombre.
 
 ## Installation
 
-1. **Téléchargez** `install_margo.exe` (Windows), l'image disque `.dmg` (Mac) ou le paquet `.deb` (Linux) depuis la [dernière version](https://github.com/Gitnmercury/Margo-apps/releases/latest).
+1. **Téléchargez** `install_margo.exe` (Windows), l'image disque `.dmg` (Mac) ou le paquet `.deb` (Linux) depuis la [dernière version](https://github.com/OhtnaStudio/Margo/releases/latest).
    L'empreinte SHA-256 est indiquée dans chaque version.
 2. **Lancez-le.** Windows peut afficher « Windows a protégé votre ordinateur », car Margo est signé avec le certificat personnel de son auteur :
    « Informations complémentaires », puis « Exécuter quand même ». Aucun droit administrateur n'est demandé.
